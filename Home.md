@@ -13,7 +13,6 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 
 ### Java Swing
 ### Eclipse Window Builder
-
 ## LIB
 
 ### Maven
@@ -25,3 +24,6 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 ### Android Studio
 ### LipeRMI for Android
 ### Android API level 30 (^Android 5.0)
+
+# Check the progress!
+* [Sprint 1](https://github.com/JesusSePe/UnDefined-DESKTOP/wiki/Sprint-1-Resume)
