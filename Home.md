@@ -11,19 +11,19 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 
 ## DEKTOP
 
-### Java Swing
-### Eclipse Window Builder
+* Java Swing
+* Eclipse Window Builder
 ## LIB
 
-### Maven
-### Hibernate
-### MySQL (_Database_)
-### LipeRMI
+* Maven
+* Hibernate
+* MySQL (_Database_)
+* LipeRMI
 
 ## APP
-### Android Studio
-### LipeRMI for Android
-### Android API level 30 (^Android 5.0)
+* Android Studio
+* LipeRMI for Android
+* Android API level 30 (^Android 5.0)
 
 # Check the progress!
 * [Sprint 1](https://github.com/JesusSePe/UnDefined-DESKTOP/wiki/Sprint-1-Resume)
