@@ -28,9 +28,9 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### LIB: Hibernate implementation with DAO design
 
-## SPECS TO REVIEW:
-
 ### DESKTOP/LOGIN: Create a login window
+
+## SPECS TO REVIEW:
 
 ### DESKTOP/ERRORS: Create a component to control erros:
 
