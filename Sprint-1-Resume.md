@@ -15,7 +15,7 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 * [Commits in App (main)](https://github.com/JesusSePe/UnDefined-APP/commits/main)
 
 ### Design the Database
-
+![DB design](https://media.discordapp.net/attachments/905812784468615209/907778116640968744/MySQL_Model.mwb.png)
 
 
 ### APP: Load the mobile app with 3 tabs (bottom)
