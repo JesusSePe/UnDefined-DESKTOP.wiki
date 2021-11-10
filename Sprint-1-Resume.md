@@ -30,6 +30,8 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### DESKTOP/LOGIN: Create a login window
 
+### DESKTOP/KAHOOTS: Create the Kahoots management window.
+
 ## SPECS TO REVIEW:
 
 ### DESKTOP/ERRORS: Create a component to control erros:
@@ -43,5 +45,3 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 ### APP/CONNECTION: Ping to server
 
 ### DESKTOP/LOGIN: Control success login
-
-### DESKTOP/KAHOOTS: Create the Kahoots management window.
