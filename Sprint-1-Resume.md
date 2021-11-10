@@ -26,9 +26,9 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### DESKTOP: On load, read the XML config file.
 
-## SPECS TO REVIEW:
-
 ### LIB: Hibernate implementation with DAO design
+
+## SPECS TO REVIEW:
 
 ### DESKTOP/LOGIN: Create a login window
 
